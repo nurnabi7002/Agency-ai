@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+* {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+
+}
+
+.container {
+  box-sizing: border-box;
+  max-width: 1366px;
+  padding: 0 20px;
+  margin: 0 auto;
+
+}
+
+.hero-text-gradient {
+  background: linear-gradient(90deg, #5044E5 0%, #42D6FF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.service-border {
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(90deg, #FB21FF 0%, #4264FF 100%) border-box;
+}
+
+
+
+
+@theme {
+  --color-primary: #5044E5;
+  --color-heading: #3B3B3B;
+  --color-bland: #8A8E9B;
+}
